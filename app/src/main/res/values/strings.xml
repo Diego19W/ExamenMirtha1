@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Examen6Sem</string>
+
+    <!-- Menu -->
+    <string name="nav_libros">Libros</string>
+    <string name="nav_usuarios">Usuarios</string>
+    <string name="nav_ajustes">Ajustes</string>
+
+    <!-- Fragment Libros -->
+    <string name="titulo_libros">Libros</string>
+    <string name="buscar_libro">Buscar libro…</string>
+    <string name="filtro_todos">Todos</string>
+    <string name="filtro_prestados">Prestados</string>
+    <string name="filtro_disponibles">Disponibles</string>
+    <string name="orden_asc">ASC</string>
+    <string name="orden_desc">DESC</string>
+    <string name="agregar_libro">Agregar Libro</string>
+    <string name="editar_libro">Editar Libro</string>
+    <string name="eliminar_libro">Eliminar libro</string>
+    <string name="eliminar">Eliminar</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="guardar">Guardar</string>
+    <string name="titulo_hint">Título</string>
+    <string name="autor_hint">Autor</string>
+
+    <!-- Fragment Usuarios -->
+    <string name="titulo_usuarios">Usuarios</string>
+    <string name="buscar_usuario">Buscar usuario…</string>
+    <string name="agregar_usuario">Agregar Usuario</string>
+    <string name="editar_usuario">Editar Usuario</string>
+    <string name="eliminar_usuario">Eliminar usuario</string>
+    <string name="nombre_hint">Nombre</string>
+    <string name="correo_hint">Correo</string>
+    <string name="telefono_hint">Teléfono</string>
+
+    <!-- Fragment Asignar Prestamo -->
+    <string name="seleccionar_usuario">Seleccione un usuario para el préstamo</string>
+    <string name="buscar_usuario_por_nombre">Buscar usuario por nombre…</string>
+
+    <!-- Fragment Ajustes -->
+    <string name="titulo_ajustes">Ajustes</string>
+    <string name="apariencia">Apariencia</string>
+    <string name="modo_oscuro">Modo Oscuro</string>
+    <string name="vista_libros">Vista de Libros</string>
+    <string name="lista">Lista</string>
+    <string name="grilla">Grilla</string>
+    <string name="estadisticas">Estadísticas</string>
+    <string name="libros_prestados">Libros prestados: %d</string>
+    <string name="total_libros">Total de libros: %d</string>
+
+    <!-- Item libro -->
+    <string name="disponible">Disponible</string>
+    <string name="prestado">Prestado</string>
+    <string name="prestar">Prestar</string>
+    <string name="devolver">Devolver</string>
+
+    <!-- Item usuario -->
+    <string name="tiene_libro">Tiene: \"%s\"</string>
+    <string name="sin_prestamos">Sin préstamos</string>
+
+    <!-- Dialogos -->
+    <string name="llenar_campos">Llena todos los campos</string>
+    <string name="prestamo_exitoso">Préstamo realizado con éxito</string>
+    <string name="correo_invalido">Correo inválido</string>
+    <string name="telefono_corto">Teléfono muy corto</string>
+    <string name="no_eliminar_con_prestamo">No se puede eliminar: tiene \"%s\" prestado</string>
+    <string name="eliminar_msg">Eliminar \"%s\"?</string>
+</resources>

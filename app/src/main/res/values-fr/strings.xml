@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Examen6Sem</string>
+
+    <string name="nav_libros">Livres</string>
+    <string name="nav_usuarios">Utilisateurs</string>
+    <string name="nav_ajustes">Paramètres</string>
+
+    <string name="titulo_libros">Livres</string>
+    <string name="buscar_libro">Rechercher un livre…</string>
+    <string name="filtro_todos">Tous</string>
+    <string name="filtro_prestados">Prêtés</string>
+    <string name="filtro_disponibles">Disponibles</string>
+    <string name="orden_asc">ASC</string>
+    <string name="orden_desc">DESC</string>
+    <string name="agregar_libro">Ajouter un livre</string>
+    <string name="editar_libro">Modifier le livre</string>
+    <string name="eliminar_libro">Supprimer le livre</string>
+    <string name="eliminar">Supprimer</string>
+    <string name="cancelar">Annuler</string>
+    <string name="guardar">Enregistrer</string>
+    <string name="titulo_hint">Titre</string>
+    <string name="autor_hint">Auteur</string>
+
+    <string name="titulo_usuarios">Utilisateurs</string>
+    <string name="buscar_usuario">Rechercher un utilisateur…</string>
+    <string name="agregar_usuario">Ajouter un utilisateur</string>
+    <string name="editar_usuario">Modifier l\'utilisateur</string>
+    <string name="eliminar_usuario">Supprimer l\'utilisateur</string>
+    <string name="nombre_hint">Nom</string>
+    <string name="correo_hint">E-mail</string>
+    <string name="telefono_hint">Téléphone</string>
+
+    <string name="seleccionar_usuario">Sélectionnez un utilisateur pour le prêt</string>
+    <string name="buscar_usuario_por_nombre">Rechercher par nom…</string>
+
+    <string name="titulo_ajustes">Paramètres</string>
+    <string name="apariencia">Apparence</string>
+    <string name="modo_oscuro">Mode sombre</string>
+    <string name="vista_libros">Affichage des livres</string>
+    <string name="lista">Liste</string>
+    <string name="grilla">Grille</string>
+    <string name="estadisticas">Statistiques</string>
+    <string name="libros_prestados">Livres prêtés : %d</string>
+    <string name="total_libros">Total de livres : %d</string>
+
+    <string name="disponible">Disponible</string>
+    <string name="prestado">Prêté</string>
+    <string name="prestar">Prêter</string>
+    <string name="devolver">Retourner</string>
+
+    <string name="tiene_libro">A : \"%s\"</string>
+    <string name="sin_prestamos">Aucun prêt</string>
+
+    <string name="llenar_campos">Remplissez tous les champs</string>
+    <string name="prestamo_exitoso">Prêt effectué avec succès</string>
+    <string name="correo_invalido">E-mail invalide</string>
+    <string name="telefono_corto">Téléphone trop court</string>
+    <string name="no_eliminar_con_prestamo">Impossible de supprimer : a \"%s\" en prêt</string>
+    <string name="eliminar_msg">Supprimer \"%s\" ?</string>
+</resources>

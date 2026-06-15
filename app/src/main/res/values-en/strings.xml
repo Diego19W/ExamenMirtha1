@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Examen6Sem</string>
+
+    <string name="nav_libros">Books</string>
+    <string name="nav_usuarios">Users</string>
+    <string name="nav_ajustes">Settings</string>
+
+    <string name="titulo_libros">Books</string>
+    <string name="buscar_libro">Search book…</string>
+    <string name="filtro_todos">All</string>
+    <string name="filtro_prestados">Loaned</string>
+    <string name="filtro_disponibles">Available</string>
+    <string name="orden_asc">ASC</string>
+    <string name="orden_desc">DESC</string>
+    <string name="agregar_libro">Add Book</string>
+    <string name="editar_libro">Edit Book</string>
+    <string name="eliminar_libro">Delete book</string>
+    <string name="eliminar">Delete</string>
+    <string name="cancelar">Cancel</string>
+    <string name="guardar">Save</string>
+    <string name="titulo_hint">Title</string>
+    <string name="autor_hint">Author</string>
+
+    <string name="titulo_usuarios">Users</string>
+    <string name="buscar_usuario">Search user…</string>
+    <string name="agregar_usuario">Add User</string>
+    <string name="editar_usuario">Edit User</string>
+    <string name="eliminar_usuario">Delete user</string>
+    <string name="nombre_hint">Name</string>
+    <string name="correo_hint">Email</string>
+    <string name="telefono_hint">Phone</string>
+
+    <string name="seleccionar_usuario">Select a user for the loan</string>
+    <string name="buscar_usuario_por_nombre">Search user by name…</string>
+
+    <string name="titulo_ajustes">Settings</string>
+    <string name="apariencia">Appearance</string>
+    <string name="modo_oscuro">Dark Mode</string>
+    <string name="vista_libros">Book View</string>
+    <string name="lista">List</string>
+    <string name="grilla">Grid</string>
+    <string name="estadisticas">Statistics</string>
+    <string name="libros_prestados">Loaned books: %d</string>
+    <string name="total_libros">Total books: %d</string>
+
+    <string name="disponible">Available</string>
+    <string name="prestado">Loaned</string>
+    <string name="prestar">Loan</string>
+    <string name="devolver">Return</string>
+
+    <string name="tiene_libro">Has: \"%s\"</string>
+    <string name="sin_prestamos">No loans</string>
+
+    <string name="llenar_campos">Fill all fields</string>
+    <string name="prestamo_exitoso">Loan successful</string>
+    <string name="correo_invalido">Invalid email</string>
+    <string name="telefono_corto">Phone too short</string>
+    <string name="no_eliminar_con_prestamo">Cannot delete: has \"%s\" on loan</string>
+    <string name="eliminar_msg">Delete \"%s\"?</string>
+</resources>
